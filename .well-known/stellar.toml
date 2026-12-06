@@ -20,3 +20,13 @@ name = "TCC Token"
 desc = "TCC is a digital asset issued on the Stellar network. Its identity is defined by the TCC asset code and the issuer account shown here. Review the issuer account, asset details, trustline requirements and available market liquidity independently before interacting with the asset."
 conditions = "TCC is a blockchain-based asset. Holding the asset means the holder controls the corresponding Stellar balance through their wallet, subject to the Stellar network, wallet security and applicable issuer authorization or asset controls. No promise is made regarding market value, liquidity, redemption, future performance or uninterrupted website hosting."
 image = "https://tccxlm.pages.dev/assets/tcc-logo.png"
+
+ [CURRENCIES]]
+code = ""
+issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+display_decimals = 7
+name = "Token"
+desc = ""
+image = "https://tccxlm.pages.dev/assets/.png"
+
+
