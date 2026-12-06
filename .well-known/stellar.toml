@@ -1,1 +1,22 @@
+# TCC — Stellar asset information file
+# Publish this file at: https://tccxlm.pages.dev/.well-known/stellar.toml
+# The Stellar account must also set its home_domain to: tccxlm.pages.dev
 
+VERSION = "2.0.0"
+
+[DOCUMENTATION]
+ORG_NAME = "TCC"
+ORG_DBA = "TCC Token"
+ORG_URL = "https://tccxlm.pages.dev/"
+ORG_LOGO = "https://tccxlm.pages.dev/assets/tcc-logo.png"
+ORG_DESCRIPTION = "TCC is a digital asset project presenting a curated directory of names across digital assets, finance, technology and global innovation. TCC is issued on the Stellar network."
+ORG_OFFICIAL_EMAIL = ""
+
+[[CURRENCIES]]
+code = "TCC"
+issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+display_decimals = 7
+name = "TCC Token"
+desc = "TCC is a digital asset issued on the Stellar network. Its identity is defined by the TCC asset code and the issuer account shown here. Review the issuer account, asset details, trustline requirements and available market liquidity independently before interacting with the asset."
+conditions = "TCC is a blockchain-based asset. Holding the asset means the holder controls the corresponding Stellar balance through their wallet, subject to the Stellar network, wallet security and applicable issuer authorization or asset controls. No promise is made regarding market value, liquidity, redemption, future performance or uninterrupted website hosting."
+image = "https://tccxlm.pages.dev/assets/tcc-logo.png"
