@@ -12,7 +12,7 @@ ORG_LOGO = "https://tccxlm.pages.dev/assets/tcc-logo.png"
 ORG_DESCRIPTION = "TCC is a digital asset project presenting a curated directory of names across digital assets, finance, technology and global innovation. TCC is issued on the Stellar network."
 ORG_OFFICIAL_EMAIL = ""
 
-[[CURRENCIES]
+[[CURRENCIES]]
 code = "TCC"
 issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
 display_decimals = 7
