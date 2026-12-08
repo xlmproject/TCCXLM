@@ -48,7 +48,7 @@ issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
 name = "Ripple"
 desc = "Ripple, crypto payments, custody and stablecoin company behind RLUSD"
 display_decimals = 7
-image = "https://tccxlm.pages.dev/logo.png"                                  RIPPLEPRIME
+image = "https://tccxlm.pages.dev/logo.png"                               
 status = "live"
 
 [[CURRENCIES]]
