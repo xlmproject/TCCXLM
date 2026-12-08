@@ -6,10 +6,10 @@ VERSION = "2.0.0"
 
 [DOCUMENTATION]
 ORG_NAME = "TCC"
-ORG_DBA = "TCC Token"
+ORG_DBA = "TCC Tokens"
 ORG_URL = "https://tccxlm.pages.dev"
 ORG_LOGO = "https://tccxlm.pages.dev/logo.png"
-ORG_DESCRIPTION = "TCC is a digital asset project presenting a curated directory of names across digital assets, finance, technology and global innovation. TCC is issued on the Stellar network."
+ORG_DESCRIPTION = "TCC is a digital assets project presenting a curated directory of names across digital assets, finance, technology and global innovation. TCC is issued on the Stellar network."
 ORG_OFFICIAL_EMAIL = "support@tccxlm.pages.dev"
 
 [[CURRENCIES]]
