@@ -14,7 +14,7 @@ ORG_OFFICIAL_EMAIL = "support@tccxlm.pages.dev"
 
 [[CURRENCIES]]
 code = "TCC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 display_decimals = 7
 name = "TCC Tokens"
 desc = "TCC is a digital assets issued on the Stellar network. Its identity is defined by the TCC assets code and the issuer account shown here. Review the issuer account, asset details, trustline requirements and available market liquidity independently before interacting with the asset."
@@ -26,7 +26,7 @@ name = "TCC Tokens Admin"
 
 [[CURRENCIES]]
 code = "XRP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "XRP"
 desc = "XRP, native asset of the XRP Ledger"
 display_decimals = 7
@@ -35,7 +35,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RLUSD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ripple USD"
 desc = "Ripple USD, Ripple's US dollar stablecoin on the XRP Ledger and Ethereum"
 display_decimals = 7
@@ -44,7 +44,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RIPPLE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ripple"
 desc = "Ripple, crypto payments, custody and stablecoin company behind RLUSD"
 display_decimals = 7
@@ -53,7 +53,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RIPPLEPRIME"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ripple Prime"
 desc = "Ripple Prime, Ripple's institutional prime brokerage, formerly Hidden Road"
 display_decimals = 7
@@ -62,7 +62,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GTREASURY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "GTreasury"
 desc = "GTreasury, corporate treasury management software owned by Ripple"
 display_decimals = 7
@@ -71,7 +71,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RAIL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Rail"
 desc = "Rail, stablecoin payments platform owned by Ripple"
 display_decimals = 7
@@ -80,7 +80,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RIPPLEX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "RippleX"
 desc = "RippleX, Ripple's developer arm building on the XRP Ledger"
 display_decimals = 7
@@ -89,7 +89,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "EVERNORTH"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Evernorth"
 desc = "Evernorth, XRP treasury company"
 display_decimals = 7
@@ -98,7 +98,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XAMAN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Xaman"
 desc = "Xaman, the leading self-custody wallet for the XRP Ledger"
 display_decimals = 7
@@ -107,7 +107,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FLR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Flare"
 desc = "Flare (FLR), blockchain that brings XRP into DeFi through FXRP"
 display_decimals = 7
@@ -116,7 +116,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XAH"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Xahau"
 desc = "Xahau (XAH), XRP Ledger-based network with smart contract Hooks"
 display_decimals = 7
@@ -125,7 +125,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "OUSG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ondo OUSG"
 desc = "Ondo Short-Term US Government Treasuries, tokenized Treasury fund available on the XRP Ledger"
 display_decimals = 7
@@ -134,7 +134,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ONDO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ondo Finance"
 desc = "Ondo Finance, issuer of tokenized US Treasuries and tokenized US stocks"
 display_decimals = 7
@@ -143,7 +143,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SBI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SBI Holdings"
 desc = "SBI Holdings, Japanese financial group and Ripple's main partner in Asia"
 display_decimals = 7
@@ -152,7 +152,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XRPC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Canary XRP ETF"
 desc = "Canary XRP ETF, US spot XRP exchange-traded fund"
 display_decimals = 7
@@ -161,7 +161,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GXRP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Grayscale XRP ETF"
 desc = "Grayscale XRP Trust ETF, Grayscale's spot XRP exchange-traded fund"
 display_decimals = 7
@@ -170,7 +170,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XRPZ"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Franklin XRP ETF"
 desc = "Franklin XRP ETF, Franklin Templeton's spot XRP exchange-traded fund"
 display_decimals = 7
@@ -179,7 +179,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CANARY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Canary Capital"
 desc = "Canary Capital, crypto ETF issuer behind the Canary XRP ETF"
 display_decimals = 7
@@ -188,7 +188,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BITWISE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Bitwise"
 desc = "Bitwise, crypto index fund and ETF manager with a spot XRP ETF"
 display_decimals = 7
@@ -197,7 +197,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GRAYSCALE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Grayscale"
 desc = "Grayscale, digital asset manager behind GBTC and GXRP"
 display_decimals = 7
@@ -206,7 +206,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "21SHARES"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "21Shares"
 desc = "21Shares, global issuer of crypto exchange-traded products"
 display_decimals = 7
@@ -215,7 +215,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "UPHOLD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Uphold"
 desc = "Uphold, digital money platform and a major venue for XRP"
 display_decimals = 7
@@ -224,7 +224,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NVIDIA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "NVIDIA"
 desc = "NVIDIA, the world's leading AI chipmaker"
 display_decimals = 7
@@ -233,7 +233,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "APPLE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Apple"
 desc = "Apple, iPhone, Mac and services"
 display_decimals = 7
@@ -242,7 +242,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MICROSOFT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Microsoft"
 desc = "Microsoft, Azure cloud, Windows and Copilot"
 display_decimals = 7
@@ -251,7 +251,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AMAZON"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Amazon"
 desc = "Amazon, e-commerce and cloud computing"
 display_decimals = 7
@@ -260,7 +260,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ALPHABET"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Alphabet"
 desc = "Alphabet, parent of Google, YouTube and Google Cloud"
 display_decimals = 7
@@ -269,7 +269,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "META"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Meta Platforms"
 desc = "Meta Platforms, Facebook, Instagram, WhatsApp and Meta AI"
 display_decimals = 7
@@ -278,7 +278,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BROADCOM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Broadcom"
 desc = "Broadcom, AI networking chips and custom accelerators"
 display_decimals = 7
@@ -287,7 +287,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TESLA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla"
 desc = "Tesla, electric vehicles, energy storage, robotics and AI"
 display_decimals = 7
@@ -296,7 +296,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SPACEX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SpaceX"
 desc = "SpaceX, Elon Musk's rocket and satellite company"
 display_decimals = 7
@@ -305,7 +305,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STARLINK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Starlink"
 desc = "Starlink, SpaceX's satellite internet network"
 display_decimals = 7
@@ -314,7 +314,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XAI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "xAI"
 desc = "xAI, Elon Musk's AI company behind Grok"
 display_decimals = 7
@@ -323,7 +323,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XCORP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "X Corp."
 desc = "X Corp., the social platform formerly known as Twitter"
 display_decimals = 7
@@ -332,7 +332,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NEURALINK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Neuralink"
 desc = "Neuralink, Elon Musk's brain-computer interface company"
 display_decimals = 7
@@ -341,7 +341,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BORING"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "The Boring Company"
 desc = "The Boring Company, Elon Musk's tunnelling company"
 display_decimals = 7
@@ -350,7 +350,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TERAFAB"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Terafab"
 desc = "Terafab, Elon Musk's planned AI chip factory in Austin, Texas, a joint venture of Tesla and SpaceX"
 display_decimals = 7
@@ -359,7 +359,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GROK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Grok"
 desc = "Grok, xAI's AI chatbot built into X"
 display_decimals = 7
@@ -368,7 +368,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SUPERGROK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SuperGrok"
 desc = "SuperGrok, xAI's premium Grok subscription"
 display_decimals = 7
@@ -377,7 +377,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GROKIMAGINE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Grok Imagine"
 desc = "Grok Imagine, xAI's AI image and video generator"
 display_decimals = 7
@@ -386,7 +386,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GROKIPEDIA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Grokipedia"
 desc = "Grokipedia, xAI's AI-written online encyclopedia"
 display_decimals = 7
@@ -395,7 +395,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "COLOSSUS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "xAI Colossus"
 desc = "xAI Colossus, xAI's AI supercomputer in Memphis"
 display_decimals = 7
@@ -404,7 +404,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XMONEY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "X Money"
 desc = "X Money, X's digital payments service"
 display_decimals = 7
@@ -413,7 +413,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XCHAT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "XChat"
 desc = "XChat, X's encrypted messaging service"
 display_decimals = 7
@@ -422,7 +422,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "OPTIMUS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Optimus"
 desc = "Tesla Optimus, Tesla's humanoid robot"
 display_decimals = 7
@@ -431,7 +431,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AI5"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla AI5"
 desc = "Tesla AI5, Tesla's custom AI chip for its cars and Optimus"
 display_decimals = 7
@@ -440,7 +440,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ROBOTAXI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Robotaxi"
 desc = "Tesla Robotaxi, Tesla's driverless ride-hailing service"
 display_decimals = 7
@@ -449,7 +449,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CYBERCAB"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Cybercab"
 desc = "Tesla Cybercab, Tesla's two-seat robotaxi with no steering wheel or pedals"
 display_decimals = 7
@@ -458,7 +458,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FSD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla FSD"
 desc = "Tesla FSD, Tesla's Full Self-Driving (Supervised) software"
 display_decimals = 7
@@ -467,7 +467,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CYBERTRUCK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Cybertruck"
 desc = "Tesla Cybertruck, Tesla's stainless-steel electric pickup"
 display_decimals = 7
@@ -476,7 +476,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ROADSTER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Roadster"
 desc = "Tesla Roadster, Tesla's electric sports car"
 display_decimals = 7
@@ -485,7 +485,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MODELY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Model Y"
 desc = "Tesla Model Y, Tesla's best-selling electric SUV"
 display_decimals = 7
@@ -494,7 +494,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MODEL3"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Model 3"
 desc = "Tesla Model 3, Tesla's electric sedan"
 display_decimals = 7
@@ -503,7 +503,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SEMI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Semi"
 desc = "Tesla Semi, Tesla's electric heavy-duty truck"
 display_decimals = 7
@@ -512,7 +512,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MEGAPACK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Megapack"
 desc = "Tesla Megapack, Tesla's utility-scale battery storage"
 display_decimals = 7
@@ -521,7 +521,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "POWERWALL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Powerwall"
 desc = "Tesla Powerwall, Tesla's home battery"
 display_decimals = 7
@@ -530,7 +530,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SUPERCHARGER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tesla Supercharger"
 desc = "Tesla Supercharger, Tesla's fast-charging network"
 display_decimals = 7
@@ -539,7 +539,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STARSHIP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Starship"
 desc = "Starship, SpaceX's fully reusable super heavy-lift rocket"
 display_decimals = 7
@@ -548,7 +548,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FALCON9"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Falcon 9"
 desc = "Falcon 9, SpaceX's reusable workhorse rocket"
 display_decimals = 7
@@ -557,7 +557,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FALCONHEAVY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Falcon Heavy"
 desc = "Falcon Heavy, SpaceX's heavy-lift rocket"
 display_decimals = 7
@@ -566,7 +566,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DRAGON"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SpaceX Dragon"
 desc = "SpaceX Dragon, SpaceX's spacecraft for crew and cargo"
 display_decimals = 7
@@ -575,7 +575,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STARSHIELD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Starshield"
 desc = "Starshield, SpaceX's satellite network for government and defence"
 display_decimals = 7
@@ -584,7 +584,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STARSHIELD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Neuralink Telepathy"
 desc = "Neuralink Telepathy, Neuralink's brain implant for controlling devices by thought"
 display_decimals = 7
@@ -593,7 +593,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BLINDSIGHT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Neuralink Blindsight"
 desc = "Neuralink Blindsight, Neuralink's implant in development to restore sight"
 display_decimals = 7
@@ -602,7 +602,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VEGASLOOP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Vegas Loop"
 desc = "Vegas Loop, The Boring Company's underground transit system in Las Vegas"
 display_decimals = 7
@@ -611,7 +611,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NETFLIX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Netflix"
 desc = "Netflix, global streaming service"
 display_decimals = 7
@@ -620,7 +620,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PALANTIR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Palantir"
 desc = "Palantir Technologies, AI and data analytics software"
 display_decimals = 7
@@ -629,7 +629,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AMD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "AMD"
 desc = "AMD, Advanced Micro Devices, CPUs and AI accelerators"
 display_decimals = 7
@@ -638,7 +638,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ASML"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ASML"
 desc = "ASML, the only maker of EUV lithography machines"
 display_decimals = 7
@@ -647,7 +647,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ARM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Arm Holdings"
 desc = "Arm Holdings, chip designs behind most smartphones"
 display_decimals = 7
@@ -656,7 +656,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CISCO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cisco"
 desc = "Cisco, networking and security"
 display_decimals = 7
@@ -665,7 +665,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "QUALCOMM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Qualcomm"
 desc = "Qualcomm, mobile and edge AI chips"
 display_decimals = 7
@@ -674,7 +674,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "INTEL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Intel"
 desc = "Intel, CPUs and chip manufacturing"
 display_decimals = 7
@@ -683,7 +683,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MICRON"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Micron Technology"
 desc = "Micron Technology, memory chips including AI high-bandwidth memory"
 display_decimals = 7
@@ -692,7 +692,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AMAT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Applied Materials"
 desc = "Applied Materials, chipmaking equipment"
 display_decimals = 7
@@ -701,7 +701,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "LAMRESEARCH"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Lam Research"
 desc = "Lam Research, wafer fabrication equipment"
 display_decimals = 7
@@ -710,7 +710,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KLA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "KLA"
 desc = "KLA, chip inspection and process control"
 display_decimals = 7
@@ -719,7 +719,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ADI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Analog Devices"
 desc = "Analog Devices, analog and mixed-signal chips"
 display_decimals = 7
@@ -728,7 +728,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TXN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Texas Instruments"
 desc = "Texas Instruments, analog and embedded chips"
 display_decimals = 7
@@ -737,7 +737,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MARVELL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Marvell"
 desc = "Marvell Technology, custom AI chips and data center networking"
 display_decimals = 7
@@ -746,7 +746,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NXP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "NXP"
 desc = "NXP Semiconductors, automotive and industrial chips"
 display_decimals = 7
@@ -755,7 +755,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GFS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "GlobalFoundries"
 desc = "GlobalFoundries, contract chipmaker with fabs in the US, Europe and Singapore"
 display_decimals = 7
@@ -764,7 +764,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SYNOPSYS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Synopsys"
 desc = "Synopsys, chip design software"
 display_decimals = 7
@@ -773,7 +773,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CADENCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cadence"
 desc = "Cadence Design Systems, chip design software"
 display_decimals = 7
@@ -782,7 +782,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ADOBE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Adobe"
 desc = "Adobe, creative and document software"
 display_decimals = 7
@@ -791,7 +791,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "INTUIT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Intuit"
 desc = "Intuit, TurboTax, QuickBooks and Credit Karma"
 display_decimals = 7
@@ -800,7 +800,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PALOALTO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Palo Alto Networks"
 desc = "Palo Alto Networks, cybersecurity"
 display_decimals = 7
@@ -809,7 +809,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CROWDSTRIKE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "CrowdStrike"
 desc = "CrowdStrike, cybersecurity platform"
 display_decimals = 7
@@ -818,7 +818,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FORTINET"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Fortinet"
 desc = "Fortinet, network firewalls and cybersecurity"
 display_decimals = 7
@@ -827,7 +827,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ZSCALER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Zscaler"
 desc = "Zscaler, cloud security platform"
 display_decimals = 7
@@ -836,7 +836,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "APPLOVIN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "AppLovin"
 desc = "AppLovin, AI-driven mobile advertising"
 display_decimals = 7
@@ -845,7 +845,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "INTUITIVE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Intuitive Surgical"
 desc = "Intuitive Surgical, maker of the da Vinci surgical robot"
 display_decimals = 7
@@ -854,7 +854,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HONEYWELL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Honeywell"
 desc = "Honeywell, automation and aerospace technology, majority owner of Quantinuum"
 display_decimals = 7
@@ -863,7 +863,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CEG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Constellation Energy"
 desc = "Constellation Energy, the largest US nuclear power producer"
 display_decimals = 7
@@ -872,7 +872,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "COREWEAVE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "CoreWeave"
 desc = "CoreWeave, AI cloud computing"
 display_decimals = 7
@@ -881,7 +881,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NEBIUS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Nebius Group"
 desc = "Nebius Group, AI cloud infrastructure"
 display_decimals = 7
@@ -890,7 +890,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SUPERMICRO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Supermicro"
 desc = "Super Micro Computer, AI servers"
 display_decimals = 7
@@ -899,7 +899,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "OPENAI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "OpenAI"
 desc = "OpenAI, creator of ChatGPT"
 display_decimals = 7
@@ -908,7 +908,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CHATGPT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ChatGPT"
 desc = "ChatGPT, OpenAI's AI assistant"
 display_decimals = 7
@@ -917,7 +917,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SORA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Sora"
 desc = "Sora, OpenAI's AI video generator"
 display_decimals = 7
@@ -926,7 +926,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CODEX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Codex"
 desc = "Codex, OpenAI's AI coding agent"
 display_decimals = 7
@@ -935,7 +935,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ANTHROPIC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Anthropic"
 desc = "Anthropic, AI safety company behind Claude"
 display_decimals = 7
@@ -944,7 +944,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CLAUDE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Claude"
 desc = "Claude, Anthropic's AI assistant"
 display_decimals = 7
@@ -953,7 +953,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CLAUDECODE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Claude Code"
 desc = "Claude Code, Anthropic's agentic coding tool"
 display_decimals = 7
@@ -962,7 +962,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DEEPMIND"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Google DeepMind"
 desc = "Google DeepMind, Alphabet's AI lab behind Gemini"
 display_decimals = 7
@@ -971,7 +971,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GEMINI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Gemini"
 desc = "Gemini, Google's AI assistant and model family"
 display_decimals = 7
@@ -980,7 +980,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "COPILOT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Copilot"
 desc = "Copilot, Microsoft's AI assistant"
 display_decimals = 7
@@ -989,7 +989,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STARGATE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Stargate"
 desc = "Stargate, AI infrastructure venture of OpenAI, SoftBank and Oracle"
 display_decimals = 7
@@ -998,7 +998,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DATABRICKS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Databricks"
 desc = "Databricks, data and AI platform"
 display_decimals = 7
@@ -1007,7 +1007,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SCALEAI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Scale AI"
 desc = "Scale AI, data and evaluation for AI models"
 display_decimals = 7
@@ -1016,7 +1016,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PERPLEXITY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Perplexity"
 desc = "Perplexity, AI-powered answer engine"
 display_decimals = 7
@@ -1025,7 +1025,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MISTRAL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Mistral AI"
 desc = "Mistral AI, Europe's leading AI model developer"
 display_decimals = 7
@@ -1034,7 +1034,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DEEPSEEK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "DeepSeek"
 desc = "DeepSeek, Chinese open-weight AI model developer"
 display_decimals = 7
@@ -1043,7 +1043,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CEREBRAS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cerebras Systems"
 desc = "Cerebras Systems, wafer-scale AI chips"
 display_decimals = 7
@@ -1052,7 +1052,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "COHERE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cohere"
 desc = "Cohere, enterprise AI models"
 display_decimals = 7
@@ -1061,7 +1061,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HUGGINGFACE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Hugging Face"
 desc = "Hugging Face, open-source AI model hub"
 display_decimals = 7
@@ -1070,7 +1070,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MIDJOURNEY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Midjourney"
 desc = "Midjourney, AI image generation"
 display_decimals = 7
@@ -1079,7 +1079,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ELEVENLABS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ElevenLabs"
 desc = "ElevenLabs, AI voice and audio"
 display_decimals = 7
@@ -1088,7 +1088,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CURSOR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cursor"
 desc = "Cursor, AI code editor made by Anysphere"
 display_decimals = 7
@@ -1097,7 +1097,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FIGURE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Figure AI"
 desc = "Figure AI, humanoid robots"
 display_decimals = 7
@@ -1106,7 +1106,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "WAYMO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Waymo"
 desc = "Waymo, Alphabet's self-driving taxi service"
 display_decimals = 7
@@ -1115,7 +1115,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ANDURIL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Anduril Industries"
 desc = "Anduril Industries, AI-powered defence technology"
 display_decimals = 7
@@ -1124,7 +1124,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AWS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Amazon Web Services"
 desc = "Amazon Web Services, the largest cloud computing platform"
 display_decimals = 7
@@ -1133,7 +1133,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AZURE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Microsoft Azure"
 desc = "Microsoft Azure, Microsoft's cloud computing platform"
 display_decimals = 7
@@ -1142,7 +1142,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ORACLE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Oracle"
 desc = "Oracle, database software and AI cloud infrastructure"
 display_decimals = 7
@@ -1151,7 +1151,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "IBM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "IBM"
 desc = "IBM, hybrid cloud, AI and quantum computing"
 display_decimals = 7
@@ -1160,7 +1160,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SALESFORCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Salesforce"
 desc = "Salesforce, CRM software and AI agents"
 display_decimals = 7
@@ -1169,7 +1169,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SERVICENOW"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ServiceNow"
 desc = "ServiceNow, enterprise workflow and AI software"
 display_decimals = 7
@@ -1178,7 +1178,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SNOWFLAKE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Snowflake"
 desc = "Snowflake, cloud data platform"
 display_decimals = 7
@@ -1187,7 +1187,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CLOUDFLARE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cloudflare"
 desc = "Cloudflare, internet security and edge network"
 display_decimals = 7
@@ -1196,7 +1196,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DELL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Dell Technologies"
 desc = "Dell Technologies, servers, PCs and AI infrastructure"
 display_decimals = 7
@@ -1205,7 +1205,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ARISTA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Arista Networks"
 desc = "Arista Networks, data center and AI networking"
 display_decimals = 7
@@ -1214,7 +1214,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VERTIV"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Vertiv"
 desc = "Vertiv, power and cooling for AI data centers"
 display_decimals = 7
@@ -1223,7 +1223,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GEVERNOVA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "GE Vernova"
 desc = "GE Vernova, gas turbines, wind power and grid equipment"
 display_decimals = 7
@@ -1232,7 +1232,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "UBER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Uber"
 desc = "Uber, ride-hailing and delivery"
 display_decimals = 7
@@ -1241,7 +1241,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ACCENTURE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Accenture"
 desc = "Accenture, IT consulting and AI services"
 display_decimals = 7
@@ -1250,7 +1250,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BERKSHIRE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Berkshire Hathaway"
 desc = "Berkshire Hathaway, the conglomerate built by Warren Buffett"
 display_decimals = 7
@@ -1259,7 +1259,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "LILLY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Eli Lilly"
 desc = "Eli Lilly, drugmaker leading in obesity and diabetes treatments"
 display_decimals = 7
@@ -1268,7 +1268,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SHOPIFY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Shopify"
 desc = "Shopify, e-commerce platform for merchants"
 display_decimals = 7
@@ -1277,7 +1277,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SPOTIFY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Spotify"
 desc = "Spotify, music and podcast streaming"
 display_decimals = 7
@@ -1286,7 +1286,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "IONQ"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "IonQ"
 desc = "IonQ, trapped-ion quantum computing company"
 display_decimals = 7
@@ -1295,7 +1295,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "QUANTINUUM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Quantinuum"
 desc = "Quantinuum, quantum computing company majority-owned by Honeywell"
 display_decimals = 7
@@ -1304,7 +1304,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PSIQUANTUM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "PsiQuantum"
 desc = "PsiQuantum, photonic quantum computing company"
 display_decimals = 7
@@ -1313,7 +1313,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RIGETTI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Rigetti Computing"
 desc = "Rigetti Computing, superconducting quantum computers"
 display_decimals = 7
@@ -1322,7 +1322,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DWAVE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "D-Wave Quantum"
 desc = "D-Wave Quantum, quantum annealing computers"
 display_decimals = 7
@@ -1331,7 +1331,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XANADU"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Xanadu"
 desc = "Xanadu, Canadian photonic quantum computing company"
 display_decimals = 7
@@ -1340,7 +1340,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "LOCKHEED"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Lockheed Martin"
 desc = "Lockheed Martin, maker of the F-35"
 display_decimals = 7
@@ -1349,7 +1349,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RTX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "RTX"
 desc = "RTX, aerospace and defence, maker of Patriot missiles and Pratt & Whitney engines"
 display_decimals = 7
@@ -1358,7 +1358,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NORTHROP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Northrop Grumman"
 desc = "Northrop Grumman, maker of the B-21 bomber"
 display_decimals = 7
@@ -1367,7 +1367,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "General Dynamics"
 desc = "General Dynamics, submarines, combat vehicles and Gulfstream jets"
 display_decimals = 7
@@ -1376,7 +1376,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "L3HARRIS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "L3Harris"
 desc = "L3Harris Technologies, defence electronics and space systems"
 display_decimals = 7
@@ -1385,7 +1385,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BOEING"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Boeing"
 desc = "Boeing, commercial jets and defence"
 display_decimals = 7
@@ -1394,7 +1394,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "GE Aerospace"
 desc = "GE Aerospace, jet engines"
 display_decimals = 7
@@ -1403,7 +1403,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ROCKETLAB"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Rocket Lab"
 desc = "Rocket Lab, launch services and spacecraft"
 display_decimals = 7
@@ -1412,7 +1412,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ASTS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "AST SpaceMobile"
 desc = "AST SpaceMobile, space-based cellular broadband"
 display_decimals = 7
@@ -1421,7 +1421,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BLUEORIGIN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Blue Origin"
 desc = "Blue Origin, Jeff Bezos's rocket and space company"
 display_decimals = 7
@@ -1430,7 +1430,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AIRBUS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Airbus"
 desc = "Airbus, commercial aircraft, defence and space"
 display_decimals = 7
@@ -1439,7 +1439,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BAE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BAE Systems"
 desc = "BAE Systems, British defence and aerospace company"
 display_decimals = 7
@@ -1448,7 +1448,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RHEINMETALL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Rheinmetall"
 desc = "Rheinmetall, German defence and ammunition maker"
 display_decimals = 7
@@ -1457,7 +1457,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SAFRAN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Safran"
 desc = "Safran, jet engines and aerospace equipment"
 display_decimals = 7
@@ -1466,7 +1466,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "THALES"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Thales"
 desc = "Thales, French defence, aerospace and cybersecurity group"
 display_decimals = 7
@@ -1475,7 +1475,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HELSING"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Helsing"
 desc = "Helsing, European AI defence company"
 display_decimals = 7
@@ -1484,7 +1484,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SHIELDAI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Shield AI"
 desc = "Shield AI, AI pilots for military drones and aircraft"
 display_decimals = 7
@@ -1493,7 +1493,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TSMC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "TSMC"
 desc = "TSMC, the world's largest contract chipmaker"
 display_decimals = 7
@@ -1502,7 +1502,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SAMSUNG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Samsung Electronics"
 desc = "Samsung Electronics, memory chips and smartphones"
 display_decimals = 7
@@ -1511,7 +1511,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SKHYNIX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SK hynix"
 desc = "SK hynix, leading supplier of AI high-bandwidth memory"
 display_decimals = 7
@@ -1520,7 +1520,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MEDIATEK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "MediaTek"
 desc = "MediaTek, Taiwanese chip designer for smartphones and AI"
 display_decimals = 7
@@ -1529,7 +1529,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TEL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tokyo Electron"
 desc = "Tokyo Electron, chipmaking equipment"
 display_decimals = 7
@@ -1538,7 +1538,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ADVANTEST"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Advantest"
 desc = "Advantest, chip testing equipment for AI processors"
 display_decimals = 7
@@ -1547,7 +1547,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SONY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Sony Group"
 desc = "Sony Group, electronics, PlayStation, music, film and image sensors"
 display_decimals = 7
@@ -1556,7 +1556,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SOFTBANK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SoftBank Group"
 desc = "SoftBank Group, Masayoshi Son's tech investment group and a major OpenAI backer"
 display_decimals = 7
@@ -1565,7 +1565,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HITACHI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Hitachi"
 desc = "Hitachi, digital, energy and industrial infrastructure"
 display_decimals = 7
@@ -1574,7 +1574,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KEYENCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Keyence"
 desc = "Keyence, factory automation sensors and vision systems"
 display_decimals = 7
@@ -1583,7 +1583,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NINTENDO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Nintendo"
 desc = "Nintendo, Switch consoles and games"
 display_decimals = 7
@@ -1592,7 +1592,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MITSUBISHI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Mitsubishi Corp."
 desc = "Mitsubishi Corporation, Japan's largest trading house"
 display_decimals = 7
@@ -1601,7 +1601,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TENCENT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tencent"
 desc = "Tencent, WeChat, games and cloud"
 display_decimals = 7
@@ -1610,7 +1610,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ALIBABA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Alibaba Group"
 desc = "Alibaba Group, e-commerce, cloud and Qwen AI models"
 display_decimals = 7
@@ -1619,7 +1619,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BYTEDANCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ByteDance"
 desc = "ByteDance, the company behind TikTok and Douyin"
 display_decimals = 7
@@ -1628,7 +1628,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SAP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SAP"
 desc = "SAP, enterprise software"
 display_decimals = 7
@@ -1637,7 +1637,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SIEMENS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Siemens"
 desc = "Siemens, industrial automation and digital industries"
 display_decimals = 7
@@ -1646,7 +1646,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SCHNEIDER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Schneider Electric"
 desc = "Schneider Electric, energy management and data center power"
 display_decimals = 7
@@ -1655,7 +1655,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NOVONORDISK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Novo Nordisk"
 desc = "Novo Nordisk, maker of Ozempic and Wegovy"
 display_decimals = 7
@@ -1664,7 +1664,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ASTRAZENECA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "AstraZeneca"
 desc = "AstraZeneca, global pharmaceutical company"
 display_decimals = 7
@@ -1673,7 +1673,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ARAMCO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Saudi Aramco"
 desc = "Saudi Aramco, the world's largest oil producer"
 display_decimals = 7
@@ -1682,7 +1682,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MERCADOLIBRE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "MercadoLibre"
 desc = "MercadoLibre, Latin America's largest e-commerce and fintech company"
 display_decimals = 7
@@ -1691,7 +1691,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NUBANK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Nubank"
 desc = "Nubank, Latin America's largest digital bank"
 display_decimals = 7
@@ -1700,7 +1700,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "RELIANCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Reliance Industries"
 desc = "Reliance Industries, Indian conglomerate in energy, telecom and digital services"
 display_decimals = 7
@@ -1709,7 +1709,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TCS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "TCS"
 desc = "Tata Consultancy Services, India's largest IT services company"
 display_decimals = 7
@@ -1718,7 +1718,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HDFCBANK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "HDFC Bank"
 desc = "HDFC Bank, India's largest private sector bank"
 display_decimals = 7
@@ -1727,7 +1727,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NASDAQ"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Nasdaq"
 desc = "Nasdaq, global exchange operator and market technology provider"
 display_decimals = 7
@@ -1736,7 +1736,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "QQQ"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Invesco QQQ"
 desc = "Invesco QQQ Trust, the ETF tracking the Nasdaq-100 index"
 display_decimals = 7
@@ -1745,7 +1745,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NYSE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "NYSE"
 desc = "New York Stock Exchange, the world's largest stock exchange"
 display_decimals = 7
@@ -1754,7 +1754,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ICE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ICE"
 desc = "Intercontinental Exchange, owner of the New York Stock Exchange"
 display_decimals = 7
@@ -1763,7 +1763,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CME"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "CME Group"
 desc = "CME Group, futures and options exchange operator behind CME, CBOT and NYMEX"
 display_decimals = 7
@@ -1772,7 +1772,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CBOE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cboe Global Markets"
 desc = "Cboe Global Markets, options and equities exchange operator"
 display_decimals = 7
@@ -1781,7 +1781,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "LSEG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "LSEG"
 desc = "London Stock Exchange Group, exchange and financial data group"
 display_decimals = 7
@@ -1790,7 +1790,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HKEX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "HKEX"
 desc = "Hong Kong Exchanges and Clearing, operator of the Hong Kong stock exchange"
 display_decimals = 7
@@ -1799,7 +1799,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "JPX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Japan Exchange Group"
 desc = "Japan Exchange Group, operator of the Tokyo Stock Exchange"
 display_decimals = 7
@@ -1808,7 +1808,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DTCC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "DTCC"
 desc = "Depository Trust & Clearing Corporation, core US clearing and settlement infrastructure"
 display_decimals = 7
@@ -1817,7 +1817,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BROADRIDGE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Broadridge"
 desc = "Broadridge, fintech whose Distributed Ledger Repo platform settles repo trades on blockchain"
 display_decimals = 7
@@ -1826,7 +1826,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "EUROCLEAR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Euroclear"
 desc = "Euroclear, international securities settlement and custody group"
 display_decimals = 7
@@ -1835,7 +1835,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SWIFT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Swift"
 desc = "Swift, the global financial messaging network used by banks"
 display_decimals = 7
@@ -1844,7 +1844,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SPGLOBAL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "S&P Global"
 desc = "S&P Global, credit ratings, indices and market data"
 display_decimals = 7
@@ -1853,7 +1853,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MOODYS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Moody's"
 desc = "Moody's, credit ratings and risk analytics"
 display_decimals = 7
@@ -1862,7 +1862,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SECURITIZE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Securitize"
 desc = "Securitize, tokenization platform behind BlackRock's BUIDL and Apollo's ACRED"
 display_decimals = 7
@@ -1871,7 +1871,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BUIDL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BlackRock BUIDL"
 desc = "BlackRock USD Institutional Digital Liquidity Fund, BlackRock's tokenized money market fund"
 display_decimals = 7
@@ -1880,7 +1880,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BENJI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Franklin BENJI"
 desc = "Franklin OnChain U.S. Government Money Fund, Franklin Templeton's tokenized money market fund"
 display_decimals = 7
@@ -1889,7 +1889,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "USYC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Circle USYC"
 desc = "Circle USYC, Circle's tokenized money market fund"
 display_decimals = 7
@@ -1898,7 +1898,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ACRED"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Apollo ACRED"
 desc = "Apollo Diversified Credit Securitize Fund, tokenized access to Apollo's private credit strategy"
 display_decimals = 7
@@ -1907,7 +1907,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "USDY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ondo USDY"
 desc = "Ondo US Dollar Yield, a tokenized note backed by short-term US Treasuries and bank deposits"
 display_decimals = 7
@@ -1916,7 +1916,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XSTOCKS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "xStocks"
 desc = "xStocks, tokenized US stocks and ETFs issued by Backed"
 display_decimals = 7
@@ -1925,7 +1925,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PAXG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "PAX Gold"
 desc = "PAX Gold, a Paxos-issued token backed by physical gold"
 display_decimals = 7
@@ -1934,7 +1934,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XAUT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tether Gold"
 desc = "Tether Gold, Tether's token backed by physical gold"
 display_decimals = 7
@@ -1943,7 +1943,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FIGR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Figure Technology"
 desc = "Figure Technology, blockchain-based lending and tokenized private credit"
 display_decimals = 7
@@ -1952,7 +1952,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SUPERSTATE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Superstate"
 desc = "Superstate, tokenized funds and onchain public equities"
 display_decimals = 7
@@ -1961,7 +1961,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CENTRIFUGE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Centrifuge"
 desc = "Centrifuge, onchain infrastructure for tokenized funds and real-world assets"
 display_decimals = 7
@@ -1970,7 +1970,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PAXOS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Paxos"
 desc = "Paxos, regulated issuer of stablecoins and tokenized gold"
 display_decimals = 7
@@ -1979,7 +1979,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CIRCLE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Circle"
 desc = "Circle, issuer of the USDC and EURC stablecoins"
 display_decimals = 7
@@ -1988,7 +1988,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "TETHER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tether"
 desc = "Tether, issuer of USDT and Tether Gold"
 display_decimals = 7
@@ -1997,7 +1997,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "USDC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "USD Coin"
 desc = "USD Coin, Circle's US dollar stablecoin"
 display_decimals = 7
@@ -2006,7 +2006,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "USDT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Tether USDt"
 desc = "Tether USDt, the largest US dollar stablecoin"
 display_decimals = 7
@@ -2015,7 +2015,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PYUSD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "PayPal USD"
 desc = "PayPal USD, PayPal's US dollar stablecoin issued by Paxos"
 display_decimals = 7
@@ -2024,7 +2024,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "EURC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "EURC"
 desc = "EURC, Circle's euro stablecoin"
 display_decimals = 7
@@ -2033,7 +2033,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DIGITALASSET"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Digital Asset"
 desc = "Digital Asset, the company behind the Canton Network"
 display_decimals = 7
@@ -2042,7 +2042,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CANTON"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Canton Network"
 desc = "Canton Network, public blockchain built for institutional finance and tokenized assets"
 display_decimals = 7
@@ -2051,7 +2051,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KINEXYS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Kinexys"
 desc = "Kinexys, J.P. Morgan's blockchain business for payments and tokenized assets"
 display_decimals = 7
@@ -2060,7 +2060,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ANCHORAGE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Anchorage Digital"
 desc = "Anchorage Digital, federally chartered digital asset bank"
 display_decimals = 7
@@ -2069,7 +2069,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BITGO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BitGo"
 desc = "BitGo, institutional digital asset custody and infrastructure"
 display_decimals = 7
@@ -2078,7 +2078,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FIREBLOCKS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Fireblocks"
 desc = "Fireblocks, custody and tokenization infrastructure for institutions"
 display_decimals = 7
@@ -2087,7 +2087,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "COINBASE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Coinbase"
 desc = "Coinbase, the largest US crypto exchange"
 display_decimals = 7
@@ -2096,7 +2096,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ROBINHOOD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Robinhood"
 desc = "Robinhood, US brokerage offering tokenized US stocks in Europe"
 display_decimals = 7
@@ -2105,7 +2105,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BINANCE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Binance"
 desc = "Binance, the largest crypto exchange by trading volume"
 display_decimals = 7
@@ -2114,7 +2114,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KRAKEN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Kraken"
 desc = "Kraken, global crypto exchange offering tokenized US stocks through xStocks"
 display_decimals = 7
@@ -2123,7 +2123,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "OKX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "OKX"
 desc = "OKX, global crypto exchange"
 display_decimals = 7
@@ -2132,7 +2132,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BYBIT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Bybit"
 desc = "Bybit, global crypto exchange"
 display_decimals = 7
@@ -2141,7 +2141,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GALAXY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Galaxy Digital"
 desc = "Galaxy Digital, digital asset financial services and AI data centers"
 display_decimals = 7
@@ -2150,7 +2150,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BULLISH"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Bullish"
 desc = "Bullish, institutional digital asset exchange and owner of CoinDesk"
 display_decimals = 7
@@ -2159,7 +2159,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ETORO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "eToro"
 desc = "eToro, global multi-asset trading platform"
 display_decimals = 7
@@ -2168,7 +2168,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STRATEGY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Strategy"
 desc = "Strategy, formerly MicroStrategy, the largest corporate holder of bitcoin"
 display_decimals = 7
@@ -2177,7 +2177,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KALSHI"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Kalshi"
 desc = "Kalshi, US-regulated prediction market"
 display_decimals = 7
@@ -2186,7 +2186,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "POLYMARKET"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Polymarket"
 desc = "Polymarket, crypto-based prediction market"
 display_decimals = 7
@@ -2195,7 +2195,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CONSENSYS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Consensys"
 desc = "Consensys, Ethereum software company behind MetaMask"
 display_decimals = 7
@@ -2204,7 +2204,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AAVE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Aave"
 desc = "Aave (AAVE), the largest decentralized lending protocol"
 display_decimals = 7
@@ -2213,7 +2213,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HYPE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Hyperliquid"
 desc = "Hyperliquid (HYPE), onchain perpetual futures exchange"
 display_decimals = 7
@@ -2222,7 +2222,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BTC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Bitcoin"
 desc = "Bitcoin (BTC), the largest cryptocurrency"
 display_decimals = 7
@@ -2231,7 +2231,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ETH"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Ethereum"
 desc = "Ethereum (ETH), the largest smart contract blockchain"
 display_decimals = 7
@@ -2240,7 +2240,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "XLM"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Stellar Lumens"
 desc = "Stellar Lumens (XLM), native asset of the Stellar network"
 display_decimals = 7
@@ -2249,7 +2249,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SOL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Solana"
 desc = "Solana (SOL), high-speed blockchain"
 display_decimals = 7
@@ -2258,7 +2258,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HBAR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Hedera"
 desc = "Hedera (HBAR), enterprise-governed public network"
 display_decimals = 7
@@ -2267,7 +2267,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "LINK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Chainlink"
 desc = "Chainlink (LINK), oracle and interoperability network"
 display_decimals = 7
@@ -2276,7 +2276,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AVAX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Avalanche"
 desc = "Avalanche (AVAX), blockchain platform used for institutional tokenized funds"
 display_decimals = 7
@@ -2285,7 +2285,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ADA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Cardano"
 desc = "Cardano (ADA), proof-of-stake blockchain"
 display_decimals = 7
@@ -2294,7 +2294,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BNB"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BNB"
 desc = "BNB, native token of BNB Chain"
 display_decimals = 7
@@ -2303,7 +2303,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DOGE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Dogecoin"
 desc = "Dogecoin (DOGE), the original meme cryptocurrency, popularized by Elon Musk"
 display_decimals = 7
@@ -2312,7 +2312,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "QNT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Quant"
 desc = "Quant (QNT), native token of Quant Network's Overledger"
 display_decimals = 7
@@ -2321,7 +2321,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SHX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Stronghold"
 desc = "Stronghold (SHX), payments and settlement token on Stellar"
 display_decimals = 7
@@ -2330,7 +2330,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VELO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Velo"
 desc = "Velo (VELO), Stellar-based settlement protocol token"
 display_decimals = 7
@@ -2339,7 +2339,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VISA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Visa"
 desc = "Visa, global card payments network"
 display_decimals = 7
@@ -2348,7 +2348,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MASTERCARD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Mastercard"
 desc = "Mastercard, global card payments network"
 display_decimals = 7
@@ -2357,7 +2357,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "AMEX"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "American Express"
 desc = "American Express, card issuer and payments network"
 display_decimals = 7
@@ -2366,7 +2366,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "PAYPAL"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "PayPal"
 desc = "PayPal, digital payments company behind PYUSD"
 display_decimals = 7
@@ -2375,7 +2375,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BLOCK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Block"
 desc = "Block, owner of Square and Cash App"
 display_decimals = 7
@@ -2384,7 +2384,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STRIPE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Stripe"
 desc = "Stripe, online payments company with stablecoin infrastructure through Bridge"
 display_decimals = 7
@@ -2393,7 +2393,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "REVOLUT"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Revolut"
 desc = "Revolut, global digital bank"
 display_decimals = 7
@@ -2402,7 +2402,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ADYEN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Adyen"
 desc = "Adyen, global payments platform"
 display_decimals = 7
@@ -2411,7 +2411,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KLARNA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Klarna"
 desc = "Klarna, buy now, pay later and digital banking"
 display_decimals = 7
@@ -2420,7 +2420,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BLACKROCK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BlackRock"
 desc = "BlackRock, the world's largest asset manager and issuer of BUIDL"
 display_decimals = 7
@@ -2429,7 +2429,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FRANKLIN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Franklin Templeton"
 desc = "Franklin Templeton, global asset manager behind BENJI and the Franklin XRP ETF"
 display_decimals = 7
@@ -2438,7 +2438,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "FIDELITY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Fidelity Investments"
 desc = "Fidelity Investments, one of the largest US asset managers and brokerages"
 display_decimals = 7
@@ -2447,7 +2447,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VANGUARD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Vanguard"
 desc = "Vanguard, the world's second-largest asset manager"
 display_decimals = 7
@@ -2456,7 +2456,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BLACKSTONE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Blackstone"
 desc = "Blackstone, the world's largest alternative asset manager"
 display_decimals = 7
@@ -2465,7 +2465,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "APOLLO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Apollo"
 desc = "Apollo Global Management, private credit and alternatives manager behind ACRED"
 display_decimals = 7
@@ -2474,7 +2474,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "KKR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "KKR"
 desc = "KKR, global private equity and credit firm"
 display_decimals = 7
@@ -2483,7 +2483,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BROOKFIELD"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Brookfield"
 desc = "Brookfield, global manager of infrastructure, renewable power and real estate"
 display_decimals = 7
@@ -2492,7 +2492,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "VANECK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "VanEck"
 desc = "VanEck, ETF and fund manager behind VBILL"
 display_decimals = 7
@@ -2501,7 +2501,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "WISDOMTREE"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "WisdomTree"
 desc = "WisdomTree, ETF manager with a range of tokenized funds"
 display_decimals = 7
@@ -2510,7 +2510,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "JPMORGAN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "JPMorgan Chase"
 desc = "JPMorgan Chase, the largest US bank"
 display_decimals = 7
@@ -2519,7 +2519,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "GOLDMAN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Goldman Sachs"
 desc = "Goldman Sachs, global investment bank with its own digital asset platform"
 display_decimals = 7
@@ -2528,7 +2528,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Morgan Stanley"
 desc = "Morgan Stanley, global investment bank and wealth manager"
 display_decimals = 7
@@ -2537,7 +2537,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BOFA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Bank of America"
 desc = "Bank of America, the second-largest US bank"
 display_decimals = 7
@@ -2546,7 +2546,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "CITIGROUP"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Citigroup"
 desc = "Citigroup, global bank behind Citi Token Services for tokenized deposits"
 display_decimals = 7
@@ -2555,7 +2555,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "WELLSFARGO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Wells Fargo"
 desc = "Wells Fargo, major US bank"
 display_decimals = 7
@@ -2564,7 +2564,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BNY"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BNY"
 desc = "BNY, the world's largest custodian bank and custodian of the RLUSD reserves"
 display_decimals = 7
@@ -2573,7 +2573,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STATESTREET"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "State Street"
 desc = "State Street, global custody bank and SPDR ETF manager"
 display_decimals = 7
@@ -2582,7 +2582,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SCHWAB"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Charles Schwab"
 desc = "Charles Schwab, major US brokerage and wealth manager"
 display_decimals = 7
@@ -2591,7 +2591,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "IBKR"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Interactive Brokers"
 desc = "Interactive Brokers, global electronic brokerage"
 display_decimals = 7
@@ -2600,7 +2600,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "HSBC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "HSBC"
 desc = "HSBC, global bank with tokenized gold and bond platforms"
 display_decimals = 7
@@ -2609,7 +2609,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "UBS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "UBS"
 desc = "UBS, the largest Swiss bank and global wealth manager"
 display_decimals = 7
@@ -2618,7 +2618,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SANTANDER"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Santander"
 desc = "Banco Santander, Spanish global bank and early Ripple investor"
 display_decimals = 7
@@ -2627,7 +2627,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BARCLAYS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Barclays"
 desc = "Barclays, British universal bank"
 display_decimals = 7
@@ -2636,7 +2636,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "BNPPARIBAS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "BNP Paribas"
 desc = "BNP Paribas, the eurozone's largest bank"
 display_decimals = 7
@@ -2645,7 +2645,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DEUTSCHEBANK"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Deutsche Bank"
 desc = "Deutsche Bank, Germany's largest bank"
 display_decimals = 7
@@ -2654,7 +2654,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SOCGEN"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Societe Generale"
 desc = "Societe Generale, French bank whose SG-Forge unit issues regulated stablecoins"
 display_decimals = 7
@@ -2663,7 +2663,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "STANCHART"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Standard Chartered"
 desc = "Standard Chartered, international bank and early Ripple investor"
 display_decimals = 7
@@ -2672,7 +2672,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "DBS"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "DBS Bank"
 desc = "DBS Bank, Singapore's largest bank"
 display_decimals = 7
@@ -2681,7 +2681,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "ICBC"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "ICBC"
 desc = "Industrial and Commercial Bank of China, the world's largest bank by assets"
 display_decimals = 7
@@ -2690,7 +2690,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MUFG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "MUFG"
 desc = "Mitsubishi UFJ Financial Group, Japan's largest bank group"
 display_decimals = 7
@@ -2699,7 +2699,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "SMFG"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "SMBC Group"
 desc = "Sumitomo Mitsui Financial Group, Japan's second-largest bank group"
 display_decimals = 7
@@ -2708,7 +2708,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "MIZUHO"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Mizuho"
 desc = "Mizuho Financial Group, one of Japan's three megabanks"
 display_decimals = 7
@@ -2717,7 +2717,7 @@ status = "live"
 
 [[CURRENCIES]]
 code = "NOMURA"
-issuer = "GCE7P2EDSVG3HA7UZCNV3OJDA4YWC4OYIMIWZW6ILJSPPB6GGZHHDTCC"
+issuer = "GAEP6MW37MMWE7GRZITNQOSFXC2YFLDUMKXIRPRVANZRZ6AX66GPBANK"
 name = "Nomura Holdings"
 desc = "Nomura Holdings, Japan's largest brokerage and investment bank"
 display_decimals = 7
